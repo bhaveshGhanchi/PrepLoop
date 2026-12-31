@@ -8,6 +8,8 @@ system design, and behavioral storytelling.
 [Live Demo](https://prep-loop-bhavesh-projects-108.vercel.app) ·
 [Source Code](https://github.com/bhaveshGhanchi/PrepLoop)
 
+![PrepLoop architecture](docs/assets/architecture.svg)
+
 ## Why PrepLoop
 
 Interview preparation is often scattered across coding platforms, documents, and
